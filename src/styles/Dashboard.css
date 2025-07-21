@@ -1,0 +1,121 @@
+/* Dashboard.css */
+
+.dashboard-wrapper {
+    background: #e1edfd;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 1.2rem 2rem;
+    border-radius: 1rem 1rem 0 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-weight: bold;
+}
+
+.logo {
+    font-size: 1.5rem;
+    color: #0f172a;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.profile span {
+    font-size: 0.95rem;
+    color: #0f172a;
+}
+
+.profile button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.dashboard-main {
+    background: white;
+    border-radius: 0 0 1rem 1rem;
+    padding: 2rem;
+    margin-top: -1px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-top h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.add-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.file-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.file-table th,
+.file-table td {
+    text-align: left;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.file-table th {
+    color: #475569;
+    font-weight: 600;
+}
+
+.rename-btn {
+    color: goldenrod;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.delete-btn {
+    color: red;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+a {
+    color: #1d4ed8;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.no-files {
+    text-align: center;
+    padding: 2rem;
+    color: #94a3b8;
+}

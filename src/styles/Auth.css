@@ -1,0 +1,74 @@
+/* src/styles/Auth.css */
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #e0f0ff, #dbeafe);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    min-height: 370px;
+
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+
+
+}
+
+.auth-card h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.auth-card input {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.auth-card button {
+    padding: 0.75rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: none;
+}
+
+.auth-card .login-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.auth-card .signup-btn {
+    background-color: #2563eb;
+    color: #111827;
+    border: 1px solid #ccc;
+}
+
+.auth-card a {
+    font-size: 0.9rem;
+    color: #3b82f6;
+    text-decoration: none;
+    margin-top: -0.5rem;
+    align-self: flex-end;
+}
+
+.auth-card .switch {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
