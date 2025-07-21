@@ -1,4 +1,5 @@
-# (public/logo.png) FileBox
+#![Logo](https://raw.githubusercontent.com/varshah/Filebox/main/public/logo.png)
+# FileBox
 
 A modern cloud-based file management dashboard built with React.js and Supabase. FileBox allows users to securely upload, view, rename, and delete files — all within a clean, user-friendly interface.
 
